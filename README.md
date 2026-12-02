@@ -29,6 +29,7 @@ Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 ## Créditos
 
 - Juego original: **magickappy**.
+- Parche «Overworld Spawns Only» (opción «Pokémon solo en el mapa»): **Background_Border_33** (Reddit).
 - Traducción al castellano: **SeCaVa**.
 
 ## Apoya el proyecto
