@@ -14,6 +14,12 @@ creado por **magickappy**.
 3. Aplícalo **directamente sobre la Negra 2 en inglés** con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
    No hace falta parchear antes el hack en inglés: el parche ya lo lleva todo.
 
+## Aleatorizador opcional
+
+Al salir de casa por primera vez, un Slowking junto a la puerta te ofrece barajar los Pokémon de la aventura
+(salvajes, regalos, huevos, intercambios y, si quieres, los equipos de los Entrenadores). Si le dices que no,
+el juego es el de siempre.
+
 Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 
 ## Créditos
