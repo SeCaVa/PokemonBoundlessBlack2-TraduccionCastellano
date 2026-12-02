@@ -17,7 +17,8 @@ creado por **magickappy**.
 ## Aleatorizador opcional
 
 Al salir de casa por primera vez, un Slowking junto a la puerta te ofrece barajar los Pokémon de la aventura
-(salvajes, regalos, huevos, intercambios y, si quieres, los equipos de los Entrenadores). Si le dices que no,
+(los iniciales del maletín de Bel, salvajes, regalos, huevos, intercambios y, si quieres, los equipos de los
+Entrenadores). Si le dices que no,
 el juego es el de siempre.
 
 Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
