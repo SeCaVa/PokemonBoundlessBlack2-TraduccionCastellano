@@ -21,6 +21,9 @@ Al salir de casa por primera vez, un Slowking junto a la puerta te ofrece baraja
 Entrenadores). Si le dices que no,
 el juego es el de siempre.
 
+El mismo Slowking ofrece también la opción «Pokémon solo en el mapa»: los salvajes se ven por la hierba y solo
+hay combate si los tocas. Se puede encender y apagar cuando quieras.
+
 Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 
 ## Créditos
