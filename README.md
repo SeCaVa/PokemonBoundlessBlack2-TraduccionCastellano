@@ -18,7 +18,8 @@ creado por **magickappy**.
 
 Al salir de casa por primera vez, un Slowking junto a la puerta te ofrece barajar los Pokémon de la aventura
 (los iniciales del maletín de Bel, salvajes, regalos, huevos, intercambios y, si quieres, los equipos de los
-Entrenadores, los movimientos, las habilidades, las MT y los objetos del suelo). Si le dices que no,
+Entrenadores, los movimientos, las habilidades, las MT, los objetos del suelo y de las tiendas, las estadísticas
+base y los tipos). Si le dices que no,
 el juego es el de siempre.
 
 El mismo Slowking ofrece también la opción «Pokémon solo en el mapa»: los salvajes se ven por la hierba y solo
