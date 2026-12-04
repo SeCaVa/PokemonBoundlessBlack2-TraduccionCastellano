@@ -5,6 +5,9 @@ creado por **magickappy**.
 
 > Todo el juego es obra de **magickappy**. Este parche solo traduce los textos y los gráficos con texto.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
+> La traducción está hecha sobre la versión **1.0.9** del hack.
+
+Última versión: **v0.65** (ROM resultante: CRC32 `D62A1309`).
 
 ## Cómo jugar
 
