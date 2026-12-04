@@ -19,11 +19,18 @@ creado por **magickappy**.
 Al salir de casa por primera vez, un Slowking junto a la puerta te ofrece barajar los Pokémon de la aventura
 (los iniciales del maletín de Bel, salvajes, regalos, huevos, intercambios y, si quieres, los equipos de los
 Entrenadores, los movimientos, las habilidades, las MT, los objetos del suelo y de las tiendas, las estadísticas
-base y los tipos). Si le dices que no,
-el juego es el de siempre.
+base y los tipos, las evoluciones, rutas con Pokémon de un mismo tipo y puertas que llevan a otro interior). Si le
+dices que no, el juego es el de siempre. Te dice tu semilla y puedes escribir otra: con las mismas opciones y la
+misma semilla sale el mismo mundo.
 
 El mismo Slowking ofrece también la opción «Pokémon solo en el mapa»: los salvajes se ven por la hierba y solo
 hay combate si los tocas. Se puede encender y apagar cuando quieras.
+
+## Menú rápido y modo Nuzlocke
+
+- Pulsa **START y R** a la vez en el mapa para abrir un menú con el PC, curar al equipo, objetos y dinero.
+- En el **Videomisor** puedes quitar el Repartir Experiencia y activar el **modo Nuzlocke** (primer encuentro de cada
+  zona, debilitados a la última caja del PC, cláusulas de repetidos y shiny) con **tope de nivel por medalla**.
 
 Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 
