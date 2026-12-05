@@ -7,7 +7,7 @@ creado por **magickappy**.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
 > La traducción está hecha sobre la versión **1.0.9** del hack.
 
-Última versión: **v0.66** (ROM resultante: CRC32 `E480B765`).
+Última versión: **v0.67** (ROM resultante: CRC32 `83EF3A5A`).
 
 ## Cómo jugar
 
