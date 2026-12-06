@@ -7,7 +7,7 @@ creado por **magickappy**.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
 > La traducción está hecha sobre la versión **1.0.9** del hack.
 
-Última versión: **v0.68** (ROM resultante: CRC32 `76A1BD67`).
+Última versión: **v0.69** (ROM resultante: CRC32 `AC58E26D`).
 
 ## Cómo jugar
 
@@ -36,6 +36,8 @@ hay combate si los tocas. Se puede encender y apagar cuando quieras.
   Pokémon Showdown.
 - En el **Videomisor** puedes quitar el Repartir Experiencia y activar el **modo Nuzlocke** (primer encuentro de cada
   zona, debilitados a la última caja del PC de recuerdo, sin volver al equipo; cláusulas de repetidos y shiny) con **tope de nivel por medalla**.
+  Opcionalmente, con **vidas** (de 1 a 99, y +1 por medalla si quieres): cada Pokémon que cae cuesta una vida y, al
+  quedarte sin vidas, el Nuzlocke termina. Sin vidas, perder un combate es el fin de la partida.
 
 Funciona con [SeCaVa's PokeDaisy](https://github.com/SeCaVa/pokedaisy), la versión de PokeDaisy adaptada a esta
 traducción.
