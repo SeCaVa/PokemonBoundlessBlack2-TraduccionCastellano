@@ -7,7 +7,7 @@ creado por **magickappy**.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
 > La traducción está hecha sobre la versión **1.0.9** del hack.
 
-Última versión: **v0.67** (ROM resultante: CRC32 `83EF3A5A`).
+Última versión: **v0.68** (ROM resultante: CRC32 `76A1BD67`).
 
 ## Cómo jugar
 
@@ -35,7 +35,7 @@ hay combate si los tocas. Se puede encender y apagar cuando quieras.
 - En ese menú, **Exportar a Showdown** muestra un código QR por cada Pokémon del equipo para importarlo en
   Pokémon Showdown.
 - En el **Videomisor** puedes quitar el Repartir Experiencia y activar el **modo Nuzlocke** (primer encuentro de cada
-  zona, debilitados a la última caja del PC, cláusulas de repetidos y shiny) con **tope de nivel por medalla**.
+  zona, debilitados a la última caja del PC de recuerdo, sin volver al equipo; cláusulas de repetidos y shiny) con **tope de nivel por medalla**.
 
 Funciona con [SeCaVa's PokeDaisy](https://github.com/SeCaVa/pokedaisy), la versión de PokeDaisy adaptada a esta
 traducción.
