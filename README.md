@@ -7,7 +7,7 @@ creado por **magickappy**.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
 > La traducción está hecha sobre la versión **1.0.9** del hack.
 
-Última versión: **v0.69** (ROM resultante: CRC32 `AC58E26D`).
+Última versión: **v0.70** (ROM resultante: CRC32 `F082A466`).
 
 ## Cómo jugar
 
@@ -31,6 +31,7 @@ hay combate si los tocas. Se puede encender y apagar cuando quieras.
 
 ## Menú rápido y modo Nuzlocke
 
+- Pulsa **L** en el mapa para abrir el DexNav sin registrarlo en Y (R repite la última búsqueda).
 - Pulsa **START y R** a la vez en el mapa para abrir un menú con el PC, curar al equipo, objetos y dinero.
 - En ese menú, **Exportar a Showdown** muestra un código QR por cada Pokémon del equipo para importarlo en
   Pokémon Showdown.
