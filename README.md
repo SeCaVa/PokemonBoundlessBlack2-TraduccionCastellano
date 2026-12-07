@@ -1,4 +1,14 @@
-# Pokémon Boundless Black 2 — Traducción al castellano
+# Pokémon Boundless Black 2 — Traducción al castellano / SCV Edition (English)
+
+> **English speakers:** this repository has **two versions** of every release.
+>
+> | Version | Release tag | Language |
+> |---|---|---|
+> | Castellano (Spanish translation) | `v0.71`, `v0.72`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.71`, `en-v0.72`… | **English** (the hack's original text, not translated) |
+>
+> The English version is the same game as the Spanish one, with the hack's own English text and all the extras
+> added in this project. See [English version](#english-version) below.
 
 Traducción no oficial al **castellano de España** de **Boundless Black 2**, el *hack* de Pokémon Edición Negra 2
 creado por **magickappy**.
@@ -7,7 +17,10 @@ creado por **magickappy**.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
 > La traducción está hecha sobre la versión **1.0.9** del hack.
 
-Última versión: **v0.70** (ROM resultante: CRC32 `F082A466`).
+Última versión: **v0.71** (ROM resultante: CRC32 `7D6BB91D`).
+
+También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
+`en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
 
 ## Cómo jugar
 
@@ -23,7 +36,8 @@ Al salir de casa por primera vez, un Slowking junto a la puerta te ofrece baraja
 (los iniciales del maletín de Bel, salvajes, regalos, huevos, intercambios y, si quieres, los equipos de los
 Entrenadores, los movimientos, las habilidades, las MT, los objetos del suelo y de las tiendas, las estadísticas
 base y los tipos, las evoluciones, rutas con Pokémon de un mismo tipo y puertas que llevan a otro interior). Si le
-dices que no, el juego es el de siempre. Te dice tu semilla y puedes escribir otra: con las mismas opciones y la
+dices que no, el juego es el de siempre. Con la opción «Megas de Entrenadores», los Entrenadores con megapiedra
+reciben otro Pokémon que puede megaevolucionar, con su piedra. Te dice tu semilla y puedes escribir otra: con las mismas opciones y la
 misma semilla sale el mismo mundo.
 
 El mismo Slowking ofrece también la opción «Pokémon solo en el mapa»: los salvajes se ven por la hierba y solo
@@ -50,6 +64,49 @@ Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 - Juego original: **magickappy**.
 - Parche «Overworld Spawns Only» (opción «Pokémon solo en el mapa»): **Background_Border_33** (Reddit).
 - Traducción al castellano: **SeCaVa**.
+
+## English version
+
+**Boundless Black 2 SCV Edition** is Boundless Black 2 by **magickappy** (hack version **1.0.9**) with its original
+English text and every extra added in this project. All the game is magickappy's work; this patch only adds the
+features below.
+
+### How to play
+
+1. Get your own copy of **Pokémon Black Version 2 (USA, Europe)** (NDSi Enhanced, CRC32 `D4427FD1`).
+   No ROMs are distributed here.
+2. Download the `.bps` patch from the latest release whose tag starts with **`en-v`**
+   (the `v…` releases without `en-` are the Spanish translation).
+3. Apply it **directly to the English Black 2** with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
+   You don't need to patch the hack first: the patch already includes it.
+
+### What it adds
+
+- **Optional in-game randomizer.** When you leave your house for the first time, a Slowking next to the door offers
+  to shuffle the adventure: Bianca's starters, wild Pokémon, gifts, eggs, trades and, if you want, Trainer teams,
+  moves, Abilities, TMs, field items, shops, base stats, types, evolutions, type-themed routes and random warps.
+  With **Trainer Megas**, Trainers holding a Mega Stone get another Pokémon that can Mega Evolve, with its stone.
+  It tells you your seed and you can type another one: same options and same seed give the same world.
+  Say no and the game is the usual one.
+- **Overworld Spawns Only** (same Slowking): wild Pokémon walk in the grass and you only battle them if you touch
+  them. You can turn it on and off whenever you like.
+- **L** on the map opens the DexNav without registering it on Y (R repeats the last search).
+- **START + R** on the map opens a quick menu: PC, heal party, items, max money and **Export to Showdown**
+  (a QR code for each party Pokémon, to import it into Pokémon Showdown).
+- On the **Xtransceiver** you can turn off the Exp. Share and enable **Nuzlocke mode** (first encounter per area,
+  fainted Pokémon go to the last PC Box as a memorial and can't rejoin the party; dupes and shiny clauses) with a
+  **level cap per badge**. Optionally, with **lives** (1 to 99, and +1 per badge if you want): each fainted Pokémon
+  costs a life and running out ends the Nuzlocke. Without lives, losing a battle ends the run.
+- After choosing your look, you can also play with the **original Black** style (Hilbert / Hilda).
+- A Chansey in your room carries a note with these tips.
+
+Found a bug? Open an *issue* with a screenshot and where it happens.
+
+**Credits:** game by **magickappy**; «Overworld Spawns Only» patch by **Background_Border_33** (Reddit);
+SCV Edition by **SeCaVa**.
+
+**Support:** [Ko-fi](https://ko-fi.com/secava) · [Patreon](https://www.patreon.com/secava) ·
+[GitHub Sponsors](https://github.com/sponsors/SeCaVa)
 
 ## Apoya el proyecto
 
