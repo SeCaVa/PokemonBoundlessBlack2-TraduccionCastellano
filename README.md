@@ -15,9 +15,10 @@ creado por **magickappy**.
 
 > Todo el juego es obra de **magickappy**. Este parche solo traduce los textos y los gráficos con texto.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
-> La traducción está hecha sobre la versión **1.0.9** del hack.
+> Desde la v0.72, la traducción está hecha sobre la **Definitive Edition** de **Background_Border_33** (sobre la
+> versión **1.0.9** del hack).
 
-Última versión: **v0.71** (ROM resultante: CRC32 `7D6BB91D`).
+Última versión: **v0.72** (ROM resultante: CRC32 `1C66C552`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -43,6 +44,17 @@ misma semilla sale el mismo mundo.
 El mismo Slowking ofrece también la opción «Pokémon solo en el mapa»: los salvajes se ven por la hierba y solo
 hay combate si los tocas. Se puede encender y apagar cuando quieras.
 
+## Definitive Edition
+
+Desde la v0.72 el juego incluye la **Definitive Edition** de Background_Border_33, traducida entera:
+
+- **96 movimientos nuevos** con sus nombres oficiales, aprendizajes actualizados y **6 MT nuevas** (MT120-MT125)
+  en el Centro Comercial Nueve.
+- **Editor de EV e IV** desde el menú del equipo y, en el **Centro Pokémon**, cambio de naturaleza, de habilidad o de
+  forma regional.
+- **Herramientas de combate** (aviso de STAB y de efectividad, estilo Fijo o Cambio) y **fondos de combate en 3D**.
+- **PC portátil** con SELECT.
+
 ## Menú rápido y modo Nuzlocke
 
 - Pulsa **L** en el mapa para abrir el DexNav sin registrarlo en Y (R repite la última búsqueda).
@@ -62,13 +74,15 @@ Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 ## Créditos
 
 - Juego original: **magickappy**.
-- Parche «Overworld Spawns Only» (opción «Pokémon solo en el mapa»): **Background_Border_33** (Reddit).
+- Definitive Edition y parche «Overworld Spawns Only» (opción «Pokémon solo en el mapa»): **Background_Border_33**
+  (Reddit), con los datos de movimientos de Radical Red 4.1 (**soupercell** y el equipo de Radical Red).
 - Traducción al castellano: **SeCaVa**.
 
 ## English version
 
-**Boundless Black 2 SCV Edition** is Boundless Black 2 by **magickappy** (hack version **1.0.9**) with its original
-English text and every extra added in this project. All the game is magickappy's work; this patch only adds the
+**Boundless Black 2 SCV Edition** is Boundless Black 2 by **magickappy** (hack version **1.0.9**, with
+**Background_Border_33's Definitive Edition** since en-v0.72) with its original English text and every extra added in
+this project. All the game is magickappy's work; this patch only adds the
 features below.
 
 ### How to play
@@ -90,6 +104,9 @@ features below.
   Say no and the game is the usual one.
 - **Overworld Spawns Only** (same Slowking): wild Pokémon walk in the grass and you only battle them if you touch
   them. You can turn it on and off whenever you like.
+- **Definitive Edition** (since en-v0.72): 96 new moves, updated learnsets and 6 new TMs (TM120-TM125) at Shopping
+  Mall Nine; a party **EV and IV editor**; **Pokémon Center services** (nature, Ability or regional form); battle
+  tools (STAB and type-effectiveness preview, Set/Switch); dynamic **3D battle backgrounds**; a portable PC on SELECT.
 - **L** on the map opens the DexNav without registering it on Y (R repeats the last search).
 - **START + R** on the map opens a quick menu: PC, heal party, items, max money and **Export to Showdown**
   (a QR code for each party Pokémon, to import it into Pokémon Showdown).
@@ -102,7 +119,8 @@ features below.
 
 Found a bug? Open an *issue* with a screenshot and where it happens.
 
-**Credits:** game by **magickappy**; «Overworld Spawns Only» patch by **Background_Border_33** (Reddit);
+**Credits:** game by **magickappy**; Definitive Edition and «Overworld Spawns Only» patch by **Background_Border_33**
+(Reddit), with move data from Radical Red 4.1 (**soupercell** and the Radical Red team);
 SCV Edition by **SeCaVa**.
 
 **Support:** [Ko-fi](https://ko-fi.com/secava) · [Patreon](https://www.patreon.com/secava) ·
