@@ -18,7 +18,7 @@ creado por **magickappy**.
 > Desde la v0.72, la traducción está hecha sobre la **Definitive Edition** de **Background_Border_33** (sobre la
 > versión **1.0.9** del hack).
 
-Última versión: **v0.72** (ROM resultante: CRC32 `1C66C552`).
+Última versión: **v0.72** (ROM resultante: CRC32 `E6C237DD`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -52,7 +52,8 @@ Desde la v0.72 el juego incluye la **Definitive Edition** de Background_Border_3
   en el Centro Comercial Nueve.
 - **Editor de EV e IV** desde el menú del equipo y, en el **Centro Pokémon**, cambio de naturaleza, de habilidad o de
   forma regional.
-- **Herramientas de combate** (aviso de STAB y de efectividad, estilo Fijo o Cambio) y **fondos de combate en 3D**.
+- **Herramientas de combate** (aviso de STAB y de efectividad, estilo Fijo o Cambio) y **fondos de combate en 3D**
+  (opcionales: «Fondos 3D: No» en el menú de SELECT vuelve a los del hack original).
 - **PC portátil** con SELECT.
 
 ## Menú rápido y modo Nuzlocke
@@ -106,7 +107,7 @@ features below.
   them. You can turn it on and off whenever you like.
 - **Definitive Edition** (since en-v0.72): 96 new moves, updated learnsets and 6 new TMs (TM120-TM125) at Shopping
   Mall Nine; a party **EV and IV editor**; **Pokémon Center services** (nature, Ability or regional form); battle
-  tools (STAB and type-effectiveness preview, Set/Switch); dynamic **3D battle backgrounds**; a portable PC on SELECT.
+  tools (STAB and type-effectiveness preview, Set/Switch); dynamic **3D battle backgrounds** (optional: «3D backgrounds: OFF» in the SELECT menu); a portable PC on SELECT.
 - **L** on the map opens the DexNav without registering it on Y (R repeats the last search).
 - **START + R** on the map opens a quick menu: PC, heal party, items, max money and **Export to Showdown**
   (a QR code for each party Pokémon, to import it into Pokémon Showdown).
