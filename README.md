@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.72`, `v0.73`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.72`, `en-v0.73`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.73`, `v0.74`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.73`, `en-v0.74`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -15,10 +15,10 @@ creado por **magickappy**.
 
 > Todo el juego es obra de **magickappy**. Este parche solo traduce los textos y los gráficos con texto.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
-> Desde la v0.72, la traducción está hecha sobre la **Definitive Edition** de **Background_Border_33**; desde la v0.73,
-> sobre la versión **1.0.10** del hack.
+> Desde la v0.72, la traducción está hecha sobre la **Definitive Edition** de **Background_Border_33**; desde la v0.74,
+> sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack.
 
-Última versión: **v0.73** (ROM resultante: CRC32 `20F547B4`).
+Última versión: **v0.74** (ROM resultante: CRC32 `A869A1E3`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -48,12 +48,13 @@ hay combate si los tocas. Se puede encender y apagar cuando quieras.
 
 Desde la v0.72 el juego incluye la **Definitive Edition** de Background_Border_33, traducida entera:
 
-- **96 movimientos nuevos** con sus nombres oficiales, aprendizajes actualizados y **6 MT nuevas** (MT120-MT125)
+- **142 movimientos nuevos** con sus nombres oficiales, aprendizajes actualizados y **6 MT nuevas** (MT120-MT125)
   en el Centro Comercial Nueve.
+- **Estilista** en los Centros Pokémon: 24 aspectos para tu personaje, gratis.
 - **Editor de EV e IV** desde el menú del equipo y, en el **Centro Pokémon**, cambio de naturaleza, de habilidad o de
   forma regional.
 - **Herramientas de combate** (aviso de STAB y de efectividad, estilo Fijo o Cambio) y **fondos de combate en 3D**
-  (opcionales: «Fondos 3D: No» en el menú de SELECT vuelve a los del hack original).
+  (opcionales: «Fondos 3D: No» en el menú de Opciones vuelve a los del hack original).
 
 ## Menú rápido y modo Nuzlocke
 
@@ -81,7 +82,7 @@ Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 ## English version
 
 **Boundless Black 2 SCV Edition** is Boundless Black 2 by **magickappy** (hack version **1.0.10**, with
-**Background_Border_33's Definitive Edition** since en-v0.72) with its original English text and every extra added in
+**Background_Border_33's Definitive Edition** since en-v0.72, official v1.0.10.6 since en-v0.74) with its original English text and every extra added in
 this project. All the game is magickappy's work; this patch only adds the
 features below.
 
@@ -104,9 +105,9 @@ features below.
   Say no and the game is the usual one.
 - **Overworld Spawns Only** (same Slowking): wild Pokémon walk in the grass and you only battle them if you touch
   them. You can turn it on and off whenever you like.
-- **Definitive Edition** (since en-v0.72): 96 new moves, updated learnsets and 6 new TMs (TM120-TM125) at Shopping
+- **Definitive Edition** (since en-v0.72): 142 new moves, a **stylist** with 24 looks in Pokémon Centers, updated learnsets and 6 new TMs (TM120-TM125) at Shopping
   Mall Nine; a party **EV and IV editor**; **Pokémon Center services** (nature, Ability or regional form); battle
-  tools (STAB and type-effectiveness preview, Set/Switch); dynamic **3D battle backgrounds** (optional: «3D backgrounds: OFF» in the SELECT menu).
+  tools (STAB and type-effectiveness preview, Set/Switch); dynamic **3D battle backgrounds** (optional: «3D Backdrops: Off» in the Options menu).
 - **L** on the map opens the DexNav without registering it on Y (R repeats the last search).
 - **START + R** on the map opens a quick menu: PC, heal party, items, max money and **Export to Showdown**
   (a QR code for each party Pokémon, to import it into Pokémon Showdown).
