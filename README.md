@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.73`, `v0.74`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.73`, `en-v0.74`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.74`, `v0.75`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.74`, `en-v0.75`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -18,7 +18,7 @@ creado por **magickappy**.
 > Desde la v0.72, la traducción está hecha sobre la **Definitive Edition** de **Background_Border_33**; desde la v0.74,
 > sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack.
 
-Última versión: **v0.74** (ROM resultante: CRC32 `A869A1E3`).
+Última versión: **v0.75** (ROM resultante: CRC32 `D930A922`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
