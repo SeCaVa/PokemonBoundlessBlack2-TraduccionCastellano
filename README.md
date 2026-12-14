@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.74`, `v0.75`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.74`, `en-v0.75`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.75`, `v0.76`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.75`, `en-v0.76`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -16,9 +16,10 @@ creado por **magickappy**.
 > Todo el juego es obra de **magickappy**. Este parche solo traduce los textos y los gráficos con texto.
 > Los textos que ya existían en Negra 2 usan la traducción oficial en castellano.
 > Desde la v0.72, la traducción está hecha sobre la **Definitive Edition** de **Background_Border_33**; desde la v0.74,
-> sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack.
+> sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack; desde la v0.76, sobre la **1.1.0.5**,
+> hecha sobre la versión 1.1.0 del hack.
 
-Última versión: **v0.75** (ROM resultante: CRC32 `D930A922`).
+Última versión: **v0.76** (ROM resultante: CRC32 `9869B793`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -81,8 +82,8 @@ Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 
 ## English version
 
-**Boundless Black 2 SCV Edition** is Boundless Black 2 by **magickappy** (hack version **1.0.10**, with
-**Background_Border_33's Definitive Edition** since en-v0.72, official v1.0.10.6 since en-v0.74) with its original English text and every extra added in
+**Boundless Black 2 SCV Edition** is Boundless Black 2 by **magickappy** (hack version **1.1.0**, with
+**Background_Border_33's Definitive Edition** since en-v0.72, official v1.0.10.6 since en-v0.74, v1.1.0.5 since en-v0.76) with its original English text and every extra added in
 this project. All the game is magickappy's work; this patch only adds the
 features below.
 
