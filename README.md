@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.75`, `v0.76`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.75`, `en-v0.76`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.76`, `v0.77`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.76`, `en-v0.77`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -19,7 +19,7 @@ creado por **magickappy**.
 > sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack; desde la v0.76, sobre la **1.1.0.5**,
 > hecha sobre la versión 1.1.0 del hack.
 
-Última versión: **v0.76** (ROM resultante: CRC32 `9869B793`).
+Última versión: **v0.77** (ROM resultante: CRC32 `BF6898BF`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -44,6 +44,10 @@ misma semilla sale el mismo mundo.
 
 El mismo Slowking ofrece también la opción «Pokémon solo en el mapa»: los salvajes se ven por la hierba y solo
 hay combate si los tocas. Se puede encender y apagar cuando quieras.
+
+En su lista está también **Nivel de Entrenadores**: todos los Entrenadores, Líderes y Alto Mando incluidos, con un
+10 %, 20 %, 30 %, 40 % o 50 % más de nivel (como mucho, el 100). El tope de nivel sube lo mismo. Funciona con o sin
+aleatorizador y se puede cambiar después en el Videomisor.
 
 ## Definitive Edition
 
@@ -106,6 +110,9 @@ features below.
   Say no and the game is the usual one.
 - **Overworld Spawns Only** (same Slowking): wild Pokémon walk in the grass and you only battle them if you touch
   them. You can turn it on and off whenever you like.
+- **Trainer levels** (same Slowking, also on the Xtransceiver; since en-v0.77): every Trainer, Gym Leaders and the
+  Elite Four included, 10% to 50% higher level (up to 100), and the level cap rises by the same amount. With or
+  without the randomizer.
 - **Definitive Edition** (since en-v0.72): 142 new moves, a **stylist** with 24 looks in Pokémon Centers, updated learnsets and 6 new TMs (TM120-TM125) at Shopping
   Mall Nine; a party **EV and IV editor**; **Pokémon Center services** (nature, Ability or regional form); battle
   tools (STAB and type-effectiveness preview, Set/Switch); dynamic **3D battle backgrounds** (optional: «3D Backdrops: Off» in the Options menu).
