@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.77`, `v0.78`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.77`, `en-v0.78`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.78`, `v0.79`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.78`, `en-v0.79`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -19,7 +19,7 @@ creado por **magickappy**.
 > sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack; desde la v0.76, sobre la **1.1.0.5**,
 > hecha sobre la versión 1.1.0 del hack.
 
-Última versión: **v0.78** (ROM resultante: CRC32 `CDA7B71B`).
+Última versión: **v0.79** (ROM resultante: CRC32 `D30601E2`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -39,7 +39,8 @@ Al salir de casa por primera vez, un Slowking junto a la puerta te ofrece baraja
 Entrenadores, los movimientos, las habilidades, las MT, los objetos del suelo y de las tiendas, las estadísticas
 base y los tipos, las evoluciones, rutas con Pokémon de un mismo tipo y puertas que llevan a otro interior). Si le
 dices que no, el juego es el de siempre. Con la opción «Megas de Entrenadores», los Entrenadores con megapiedra
-reciben otro Pokémon que puede megaevolucionar, con su piedra. Te dice tu semilla y puedes escribir otra: con las mismas opciones y la
+reciben otro Pokémon que puede megaevolucionar, con su piedra. Con «Líderes de un tipo», cada Líder de Gimnasio
+sale con un tipo al azar y todo su equipo es de ese tipo. Te dice tu semilla y puedes escribir otra: con las mismas opciones y la
 misma semilla sale el mismo mundo.
 
 El mismo Slowking ofrece también la opción «Pokémon solo en el mapa»: los salvajes se ven por la hierba y solo
@@ -51,7 +52,7 @@ aleatorizador y se puede cambiar después en el Videomisor.
 
 Desde la v0.78 hay **Ayudas de combate**: en el combate, el bolsillo de las Poké Balls muestra el % de captura de cada
 Ball con el Pokémon salvaje que tienes delante, y los tipos de tu Pokémon y del rival aparecen junto a sus barras de
-PS. Se quitan en el Videomisor («Ayudas de combate: No»).
+PS (los tuyos, debajo de la barra). Se quitan en el Videomisor («Ayudas de combate: No»).
 
 ## Definitive Edition
 
@@ -110,6 +111,7 @@ features below.
   to shuffle the adventure: Bianca's starters, wild Pokémon, gifts, eggs, trades and, if you want, Trainer teams,
   moves, Abilities, TMs, field items, shops, base stats, types, evolutions, type-themed routes and random warps.
   With **Trainer Megas**, Trainers holding a Mega Stone get another Pokémon that can Mega Evolve, with its stone.
+  With **Mono-type Leaders**, each Gym Leader gets a random type and their whole team is of that type.
   It tells you your seed and you can type another one: same options and same seed give the same world.
   Say no and the game is the usual one.
 - **Overworld Spawns Only** (same Slowking): wild Pokémon walk in the grass and you only battle them if you touch
