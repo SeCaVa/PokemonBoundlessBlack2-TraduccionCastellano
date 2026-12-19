@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.78`, `v0.79`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.78`, `en-v0.79`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.79`, `v0.80`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.79`, `en-v0.80`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -19,7 +19,7 @@ creado por **magickappy**.
 > sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack; desde la v0.76, sobre la **1.1.0.5**,
 > hecha sobre la versión 1.1.0 del hack.
 
-Última versión: **v0.79** (ROM resultante: CRC32 `D30601E2`).
+Última versión: **v0.80** (ROM resultante: CRC32 `5D2DDF43`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -40,7 +40,10 @@ Entrenadores, los movimientos, las habilidades, las MT, los objetos del suelo y 
 base y los tipos, las evoluciones, rutas con Pokémon de un mismo tipo y puertas que llevan a otro interior). Si le
 dices que no, el juego es el de siempre. Con la opción «Megas de Entrenadores», los Entrenadores con megapiedra
 reciben otro Pokémon que puede megaevolucionar, con su piedra. Con «Líderes de un tipo», cada Líder de Gimnasio
-sale con un tipo al azar y todo su equipo es de ese tipo. Te dice tu semilla y puedes escribir otra: con las mismas opciones y la
+sale con un tipo al azar y todo su equipo es de ese tipo. «Películas de Pokéwood» baraja también los
+Pokémon de las películas. Con los movimientos barajados, quien evoluciona sabiendo un movimiento pide el que lo
+sustituye en su lista. Con las puertas aleatorias, Entrenadores y salvajes no pasan del tope de nivel de tus
+medallas. Te dice tu semilla y puedes escribir otra: con las mismas opciones y la
 misma semilla sale el mismo mundo.
 
 El mismo Slowking ofrece también la opción «Pokémon solo en el mapa»: los salvajes se ven por la hierba y solo
@@ -76,6 +79,8 @@ Desde la v0.72 el juego incluye la **Definitive Edition** de Background_Border_3
   zona, debilitados a la última caja del PC de recuerdo, sin volver al equipo; cláusulas de repetidos y shiny) con **tope de nivel por medalla**.
   Opcionalmente, con **vidas** (de 1 a 99, y +1 por medalla si quieres): cada Pokémon que cae cuesta una vida y, al
   quedarte sin vidas, el Nuzlocke termina. Sin vidas, perder un combate es el fin de la partida.
+  También hay **Egglocke**: cada Pokémon que capturas se cambia por un Huevo de una especie al azar que eclosiona
+  enseguida al mismo nivel (con el aleatorizador, sus movimientos, habilidades y tipos salen barajados).
 
 Funciona con [SeCaVa's PokeDaisy](https://github.com/SeCaVa/pokedaisy), la versión de PokeDaisy adaptada a esta
 traducción.
@@ -112,6 +117,9 @@ features below.
   moves, Abilities, TMs, field items, shops, base stats, types, evolutions, type-themed routes and random warps.
   With **Trainer Megas**, Trainers holding a Mega Stone get another Pokémon that can Mega Evolve, with its stone.
   With **Mono-type Leaders**, each Gym Leader gets a random type and their whole team is of that type.
+  **Pokéstar films** shuffles the Pokéstar Studios films too. With randomized moves, Pokémon that evolve while
+  knowing a move need the one that replaces it in their learnset.
+  With random warps, Trainers and wild Pokémon never go above the level cap for your badges.
   It tells you your seed and you can type another one: same options and same seed give the same world.
   Say no and the game is the usual one.
 - **Overworld Spawns Only** (same Slowking): wild Pokémon walk in the grass and you only battle them if you touch
@@ -131,6 +139,8 @@ features below.
   fainted Pokémon go to the last PC Box as a memorial and can't rejoin the party; dupes and shiny clauses) with a
   **level cap per badge**. Optionally, with **lives** (1 to 99, and +1 per badge if you want): each fainted Pokémon
   costs a life and running out ends the Nuzlocke. Without lives, losing a battle ends the run.
+  There is also **Egglocke**: every Pokémon you catch is swapped for an Egg of a random species that hatches
+  quickly at the same level (with the randomizer, its moves, Abilities and types are randomized too).
 - After choosing your look, you can also play with the **original Black** style (Hilbert / Hilda).
 - A Chansey in your room carries a note with these tips.
 
