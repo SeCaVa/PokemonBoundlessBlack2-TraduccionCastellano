@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.81`, `v0.82`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.81`, `en-v0.82`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.82`, `v0.83`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.82`, `en-v0.83`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -19,7 +19,7 @@ creado por **magickappy**.
 > sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack; desde la v0.76, sobre la **1.1.0.5**,
 > hecha sobre la versión 1.1.0 del hack.
 
-Última versión: **v0.82** (ROM resultante: CRC32 `437E90EC`).
+Última versión: **v0.83** (ROM resultante: CRC32 `0545B74A`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -57,6 +57,10 @@ Desde la v0.78 hay **Ayudas de combate**: en el combate, el bolsillo de las Pok�
 Ball con el Pokémon salvaje que tienes delante, y los tipos de tu Pokémon y del rival aparecen junto a sus barras de
 PS (los tuyos, debajo de la barra). Se quitan en el Videomisor («Ayudas de combate: No»).
 
+Desde la v0.83 el Videomisor (START + R) tiene dos opciones más, apagadas de serie: **Más música de combate** (los
+legendarios y los Entrenadores importantes suenan con el tema de su juego de origen) y **Más transiciones** (entradas
+de combate propias para legendarios, equipos malvados y personajes de otros juegos). Las dos son obra de **teezgo**.
+
 ## Definitive Edition
 
 Desde la v0.72 el juego incluye la **Definitive Edition** de Background_Border_33, traducida entera:
@@ -92,6 +96,9 @@ Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 - Juego original: **magickappy**.
 - Definitive Edition y parche «Overworld Spawns Only» (opción «Pokémon solo en el mapa»): **Background_Border_33**
   (Reddit), con los datos de movimientos de Radical Red 4.1 (**soupercell** y el equipo de Radical Red).
+- Música de combate y transiciones opcionales (v0.83): **teezgo**
+  ([música](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/),
+  [transiciones](https://teezgo.github.io/Boundless-Black-2-Transitions-Patch/)).
 - Traducción al castellano: **SeCaVa**.
 
 ## English version
@@ -129,6 +136,8 @@ features below.
   without the randomizer.
 - **Battle helpers** (since en-v0.78; Xtransceiver option, on by default): the Poké Balls pocket shows each Ball's
   catch % against the wild Pokémon in front of you, and both Pokémon's types show next to their HP bars.
+- **More battle music** and **More transitions** (since en-v0.83; Xtransceiver options, off by default): Legendary
+  Pokémon and major Trainers get the theme from their original game and their own battle intro. Both by **teezgo**.
 - **Definitive Edition** (since en-v0.72): 142 new moves, a **stylist** with 24 looks in Pokémon Centers, updated learnsets and 6 new TMs (TM120-TM125) at Shopping
   Mall Nine; a party **EV and IV editor**; **Pokémon Center services** (nature, Ability or regional form); battle
   tools (STAB and type-effectiveness preview, Set/Switch); dynamic **3D battle backgrounds** (optional: «3D Backdrops: Off» in the Options menu).
@@ -148,7 +157,9 @@ Found a bug? Open an *issue* with a screenshot and where it happens.
 
 **Credits:** game by **magickappy**; Definitive Edition and «Overworld Spawns Only» patch by **Background_Border_33**
 (Reddit), with move data from Radical Red 4.1 (**soupercell** and the Radical Red team);
-SCV Edition by **SeCaVa**.
+optional battle music and transitions by **teezgo**
+([music](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/),
+[transitions](https://teezgo.github.io/Boundless-Black-2-Transitions-Patch/)); SCV Edition by **SeCaVa**.
 
 **Support:** [Ko-fi](https://ko-fi.com/secava) · [Patreon](https://www.patreon.com/secava) ·
 [GitHub Sponsors](https://github.com/sponsors/SeCaVa)
