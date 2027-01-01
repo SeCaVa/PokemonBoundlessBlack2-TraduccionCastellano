@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.83`, `v0.84`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.83`, `en-v0.84`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.84`, `v0.85`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.84`, `en-v0.85`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -19,7 +19,7 @@ creado por **magickappy**.
 > sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack; desde la v0.76, sobre la **1.1.0.5**,
 > hecha sobre la versión 1.1.0 del hack.
 
-Última versión: **v0.84** (ROM resultante: CRC32 `9EDBDCC7`).
+Última versión: **v0.85** (ROM resultante: CRC32 `0F2177A5`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
@@ -57,9 +57,12 @@ Desde la v0.78 hay **Ayudas de combate**: en el combate, el bolsillo de las Pok�
 Ball con el Pokémon salvaje que tienes delante, y los tipos de tu Pokémon y del rival aparecen junto a sus barras de
 PS (los tuyos, debajo de la barra). Se quitan en el Videomisor («Ayudas de combate: No»).
 
-Desde la v0.83 el Videomisor (START + R) tiene dos opciones más, apagadas de serie: **Más música de combate** (los
+Desde la v0.83 el Videomisor (**SELECT** en el mapa) tiene dos opciones más, apagadas de serie: **Más música de combate** (los
 legendarios y los Entrenadores importantes suenan con el tema de su juego de origen) y **Más transiciones** (entradas
 de combate propias para legendarios, equipos malvados y personajes de otros juegos). Las dos son obra de **teezgo**.
+
+Desde la v0.85 también está **Texto instantáneo**, apagada de serie: los mensajes salen enteros de golpe, en el mapa, en
+los menús y en los combates.
 
 ## Definitive Edition
 
@@ -138,6 +141,8 @@ features below.
   catch % against the wild Pokémon in front of you, and both Pokémon's types show next to their HP bars.
 - **More battle music** and **More transitions** (since en-v0.83; Xtransceiver options, off by default): Legendary
   Pokémon and major Trainers get the theme from their original game and their own battle intro. Both by **teezgo**.
+- **Instant text** (since en-v0.85; Xtransceiver option, off by default): messages show up all at once. Press **SELECT**
+  on the map to open the Xtransceiver options.
 - **Definitive Edition** (since en-v0.72): 142 new moves, a **stylist** with 24 looks in Pokémon Centers, updated learnsets and 6 new TMs (TM120-TM125) at Shopping
   Mall Nine; a party **EV and IV editor**; **Pokémon Center services** (nature, Ability or regional form); battle
   tools (STAB and type-effectiveness preview, Set/Switch); dynamic **3D battle backgrounds** (optional: «3D Backdrops: Off» in the Options menu).
