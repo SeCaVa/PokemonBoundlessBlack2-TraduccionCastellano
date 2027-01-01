@@ -4,8 +4,8 @@
 >
 > | Version | Release tag | Language |
 > |---|---|---|
-> | Castellano (Spanish translation) | `v0.82`, `v0.83`… | Spanish |
-> | **SCV Edition (English)** | `en-v0.82`, `en-v0.83`… | **English** (the hack's original text, not translated) |
+> | Castellano (Spanish translation) | `v0.83`, `v0.84`… | Spanish |
+> | **SCV Edition (English)** | `en-v0.83`, `en-v0.84`… | **English** (the hack's original text, not translated) |
 >
 > The English version is the same game as the Spanish one, with the hack's own English text and all the extras
 > added in this project. See [English version](#english-version) below.
@@ -19,7 +19,7 @@ creado por **magickappy**.
 > sobre su versión oficial **1.0.10.6**, hecha sobre la versión 1.0.10 del hack; desde la v0.76, sobre la **1.1.0.5**,
 > hecha sobre la versión 1.1.0 del hack.
 
-Última versión: **v0.83** (ROM resultante: CRC32 `0545B74A`).
+Última versión: **v0.84** (ROM resultante: CRC32 `9EDBDCC7`).
 
 También hay una **versión en inglés** (sin traducir, con todas las novedades): sus *releases* llevan la etiqueta
 `en-v…`. Para jugar en castellano, usa las que se llaman solo `v…`.
